@@ -20,7 +20,6 @@
 [![Build](https://img.shields.io/github/actions/workflow/status/vezel-dev/zig-sdk/build.yml?branch=master)](https://github.com/vezel-dev/zig-sdk/actions/workflows/build.yml)
 [![Discussions](https://img.shields.io/github/discussions/vezel-dev/zig-sdk?color=teal)](https://github.com/vezel-dev/zig-sdk/discussions)
 [![Discord](https://img.shields.io/badge/discord-chat-7289da?logo=discord)](https://discord.gg/wtzCfaX2Nj)
-[![Zulip](https://img.shields.io/badge/zulip-chat-394069?logo=zulip)](https://vezel.zulipchat.com)
 
 </div>
 
@@ -54,7 +53,7 @@ To install an SDK package in a project, add it to your `global.json` under the
 `msbuild-sdks` property.
 
 For more information, please visit the
-[project home page](https://docs.vezel.dev/zig-sdk).
+[project home page](https://vezel.gitbook.io/zig-sdk).
 
 ## Building
 

@@ -22,7 +22,7 @@
         <Nullable>enable</Nullable>
         <PackageIcon>zig.png</PackageIcon>
         <PackageLicenseExpression>0BSD</PackageLicenseExpression>
-        <PackageProjectUrl>https://docs.vezel.dev/zig-sdk</PackageProjectUrl>
+        <PackageProjectUrl>https://vezel.gitbook.io/zig-sdk</PackageProjectUrl>
         <PackageReadmeFile>PACKAGE.md</PackageReadmeFile>
         <PolySharpIncludeRuntimeSupportedAttributes>true</PolySharpIncludeRuntimeSupportedAttributes>
         <RepositoryUrl>https://github.com/vezel-dev/zig-sdk.git</RepositoryUrl>

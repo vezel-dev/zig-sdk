@@ -16,4 +16,4 @@ This project offers the following packages:
   MSBuild SDK and associated tasks.
 
 For more information, please visit the
-[project home page](https://docs.vezel.dev/zig-sdk).
+[project home page](https://vezel.gitbook.io/zig-sdk).
